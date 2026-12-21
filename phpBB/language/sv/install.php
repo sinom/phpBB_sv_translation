@@ -237,6 +237,9 @@ $lang = array_merge($lang, array(
 	'SERVER_CONFIG'				=> 'Serverkonfiguration',
 	'SCRIPT_PATH'				=> 'Skriptsökväg',
 	'SCRIPT_PATH_EXPLAIN'		=> 'Sökvägen där phpBB finns, relativt till domännamnet, t.ex. <samp>/phpBB3</samp>.',
+
+	// Errors
+	'INST_ERR_MISSING_SERVER_NAME'	=> 'Du måste ange ett domännamn.',
 ));
 
 // Default database schema entries...

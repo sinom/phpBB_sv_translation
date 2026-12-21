@@ -67,6 +67,7 @@ $lang = array_merge($lang, array(
 	'GROUP_JOIN_PENDING_CONFIRM'		=> 'Är du säker på att du vill ansöka om medlemskap i den valda gruppen?',
 	'GROUP_JOINED'						=> 'Gick med i den valda gruppen.',
 	'GROUP_JOINED_PENDING'				=> 'Ansökte om medlemskap i gruppen. Vänta tills en gruppledare har godkänt ditt medlemskap.',
+	'GROUP_LEADER_RESTRICTED'			=> 'Vissa grupper som du är ledare för finns inte med i listan här. Särskilda grupper samt grupper med administrativa behörigheter kan endast hanteras av styrelseadministratörer via administrationspanelen.',
 	'GROUP_LIST'						=> 'Hantera medlemmar',
 	'GROUP_MEMBERS'						=> 'Gruppmedlemmar',
 	'GROUP_NAME'						=> 'Gruppnamn',
@@ -85,6 +86,7 @@ $lang = array_merge($lang, array(
 	'LOGIN_EXPLAIN_GROUP'	=> 'Du måste logga in för att visa gruppdetaljer.',
 
 	'NO_LEADERS'					=> 'Du är inte ledare för några grupper.',
+	'NOT_ALLOWED_MANAGE_GROUP_ACP'	=> 'Särskilda grupper och grupper med administrativa behörigheter kan endast hanteras av styrelseadministratörer via administrationspanelen.',
 	'NOT_LEADER_OF_GROUP'			=> 'Den valda operationen kunde inte utföras eftersom du inte är ledare för den valda gruppen.',
 	'NOT_MEMBER_OF_GROUP'			=> 'Den valda operationen kunde inte utföras eftersom du inte är medlem i den valda gruppen, eller så har din ansökan om medlemskap inte beviljats än.',
 	'NOT_RESIGN_FROM_DEFAULT_GROUP'	=> 'Du kan inte lämna din standardgrupp.',

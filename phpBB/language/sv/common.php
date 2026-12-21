@@ -189,6 +189,7 @@ $lang = array_merge($lang, array(
 	'CONFIRM_CODE'			=> 'Verifieringskod',
 	'CONFIRM_CODE_EXPLAIN'	=> 'Ange koden exakt som den visas. Bokstäverna är inte skiftlägeskänsliga.',
 	'CONFIRM_CODE_WRONG'	=> 'Verifieringskoden du angav var felaktig.',
+	'CONFIRM_EXPIRED'		=> 'Denna bekräftelse har gått ut. Vänligen bekräfta igen.<br><br>%s',
 	'CONFIRM_OPERATION'		=> 'Är du säker på att du vill utföra denna åtgärd?',
 	'CONFIRM_AVATAR_DELETE' => 'Är du säker på att du vill ta bort din profilbild?',
 	'CONGRATULATIONS'		=> 'Vi gratulerar',
@@ -1002,6 +1003,16 @@ $lang = array_merge($lang, array(
 		'Oct'	=>			'okt',
 		'Nov'	=>			'nov',
 		'Dec'	=>			'dec',
+
+		// Ante meridiem and post meridiem for the "a" (lowercase) and "A" (uppercase) date format characters.
+		// These entries are required for all languages. Translate them if your language writes am/pm
+		// differently from English, otherwise keep the English values unchanged.
+		'MERIDIEM'	=> array(
+			'am'	=> 'am',
+			'pm'	=> 'pm',
+			'AM'	=> 'AM',
+			'PM'	=> 'PM',
+		),
 	),
 
 	// Timezones can be translated. We use this for the Etc/GMT timezones here,

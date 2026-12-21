@@ -360,7 +360,8 @@ $lang = array_merge($lang, array(
 	'COOKIE_DOMAIN'				=> 'Domän för cookie',
 	'COOKIE_DOMAIN_EXPLAIN'		=> 'I de flesta fall är cookiedomänen valfri. Lämna den tom om du är osäker.<br><br> Om du har ett forum integrerat med annan programvara eller har flera domäner, måste du göra följande för att bestämma cookiedomänen. Om du har något som <i>example.com</i> och <i>forums.example.com</i>, eller kanske <i>forums.example.com</i> och <i>blog.example.com</i>. Ta bort underdomänerna tills du hittar den gemensamma domänen, <i>example.com</i>. Lägg nu till en punkt framför den gemensamma domänen så anger du .example.com (notera punkten i början).',
 	'COOKIE_NAME'				=> 'Namn på cookie',
-	'COOKIE_NAME_EXPLAIN'		=> 'Detta kan vara vad du vill, gör det originellt. När cookieinställningarna ändras bör namnet på cookien ändras.',
+	'COOKIE_NAME_EXPLAIN'		=> 'Detta kan vara vad du vill. Gör det originellt. Det får endast innehålla alfanumeriska tecken, understreck och bindestreck. Varje gång cookie-inställningarna ändras bör även namnet på cookien ändras.',
+	'COOKIE_NAME_INVALID'		=> 'Cookienamnet får endast innehålla alfanumeriska tecken, understreck och bindestreck.',
 	'COOKIE_NOTICE'				=> 'Meddelande om cookies',
 	'COOKIE_NOTICE_EXPLAIN'		=> 'Om denna inställning aktiveras så visas ett meddelande om cookies när forumet besöks. Detta kan vara ett lagkrav beroende på forumets innehåll och aktiverade tillägg.',
 	'COOKIE_PATH'				=> 'Sökväg för cookie',
@@ -450,7 +451,7 @@ $lang = array_merge($lang, array(
 	'AUTH_PROVIDER_OAUTH_TITLE'					=> 'OAuth',
 	'AUTH_PROVIDER_OAUTH_SECRET'				=> 'Hemlighet',
 
-	'APACHE_SETUP_BEFORE_USE'	=> 'Du måste ställa in apache autentisering innan du kan ändra phpBB till denna autentiseringsmetod. Kom ihåg att användarnamnet som du använder för apacheautentiseringen måste vara samma som ditt phpBB-användarnamn. Apacheautentisering kan endast användas med mod_php (inte med CGI versionen).',
+	'APACHE_SETUP_BEFORE_USE'	=> 'Du måste konfigurera autentisering via webbservern innan du ställer in phpBB på att använda denna autentiseringsmetod. Webbservern måste tillhandahålla det autentiserade användarnamnet i variabeln REMOTE_USER, och hela forumet måste skyddas av denna mekanism. Tänk på att det användarnamn du använder för autentisering via webbservern måste vara detsamma som ditt användarnamn i phpBB.',
 
 	'LDAP'							=> 'LDAP',
 	'LDAP_DN'						=> 'LDAP bas <var>dn</var>',
@@ -496,7 +497,7 @@ $lang = array_merge($lang, array(
 	'SERVER_NAME'				=> 'Domännamn',
 	'SERVER_NAME_EXPLAIN'		=> 'Domännamnet som detta forum körs på (t.ex. <samp>example.com</samp>).',
 	'SERVER_PORT'				=> 'Serverport',
-	'SERVER_PORT_EXPLAIN'		=> 'Porten som din server körs på, oftast 80, ändra endast om annan.',
+	'SERVER_PORT_EXPLAIN'		=> 'Porten som din server körs på (t.ex. ”443” för <em>https</em> eller ”80” för <em>http</em>). Ändra endast om den är annorlunda.',
 	'SERVER_PROTOCOL'			=> 'Serverprotokoll',
 	'SERVER_PROTOCOL_EXPLAIN'	=> 'Detta används som serverprotokoll om dessa inställningar är påtvingade. Om tom eller inte påtvingad så kommer protokollet avgöras av inställningarna för cookiesäkerhet (<samp>http://</samp> eller <samp>https://</samp>).',
 	'SERVER_URL_SETTINGS'		=> 'URL-inställningar för servern',

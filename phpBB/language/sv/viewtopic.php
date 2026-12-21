@@ -124,6 +124,7 @@ $lang = array_merge($lang, array(
 		2	=>			'%d inlägg',
 	),
 	'VIEW_UNREAD_POST'		=> 'Första olästa inlägg',
+	'VOTE_ALREADY_CAST'		=> 'Du har redan röstat i denna omröstning.',
 	'VOTE_SUBMITTED'		=> 'Din röst räknades.',
 	'VOTE_CONVERTED'		=> 'Ändrng av röst stöds inte för konverterade omröstningar.',
 

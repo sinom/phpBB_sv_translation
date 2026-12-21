@@ -140,6 +140,7 @@ $lang = array_merge($lang, array(
 	'USERNAME_BEGINS_WITH'	=> 'Användarnamn som börjar med',
 	'USER_ADMIN'			=> 'Administrera användare',
 	'USER_BAN'				=> 'Bannlys',
+	'USER_BANNED'			=> 'Bannlyst',
 	'USER_FORUM'			=> 'Användarstatistik',
 	'USER_LAST_REMINDED'	=>	array(
 		0	=>			'Ingen påminnelse har sänts',

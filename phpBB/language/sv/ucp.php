@@ -670,6 +670,7 @@ $lang = array_merge($lang, array(
 	),
 
 	'GROUPS_EXPLAIN'	=> 'Användargrupper låter administratörer hantera användare på ett enklare och smartare sätt. Du kommer som standard placeras i en specifik grupp, detta är din standardgrupp. Denna grupp bestämmer hur du visas för andra användare, till exempel användarnamnsfärg, visningsbild, titel, m.m. Om forumadministratörerna tillåter det så kan du möjligen byta standardgrupp. Du kan också placeras i eller gå med i andra grupper. Visa grupper kan ge extra tillgång till innehåll eller öka dina möjligheter på andra områden.',
+	'GROUPS_MANAGE_EXPLAIN'	=> 'Grupper du leder kan ändra detaljerna för sina användargrupper, såsom namn, beskrivning, färg, rang eller avatar, och lägga till, ta bort eller godkänna medlemmar. Beroende på dina behörigheter kan vissa av dessa alternativ inte vara tillgängliga.',
 	'GROUP_LEADER'		=> 'Grupper du leder',
 	'GROUP_MEMBER'		=> 'Grupper du är medlem i',
 	'GROUP_PENDING'		=> 'Grupper du ansökt om medlemskap i',

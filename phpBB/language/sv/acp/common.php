@@ -378,9 +378,9 @@ $lang = array_merge($lang, array(
 	'ERROR_MBSTRING_ENCODING_TRANSLATION'			=> 'Transparent teckenkodning är inkorrekt konfigurerad',
 	'ERROR_MBSTRING_ENCODING_TRANSLATION_EXPLAIN'	=> '<var>mbstring.encoding_translation</var> måste vara 0. Du kan kontrollera det nuvarande värdet på sidan med <samp>PHP-information</samp>.',
 	'ERROR_MBSTRING_HTTP_INPUT'						=> 'HTTP input teckenkonvertering är inkorrekt konfigurerad',
-	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var> måste vara tomt. Du kan kontrollera det nuvarande värdet på sidan med <samp>PHP-information</samp>.',
+	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var> måste lämnas tomt eller ställas in på <samp>UTF-8</samp>. Du kan kontrollera det aktuella värdet på sidan <samp>PHP-information</samp>.',
 	'ERROR_MBSTRING_HTTP_OUTPUT'					=> 'HTTP output teckenkonvertering är inkorrekt konfigurerad',
-	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var> måste vara tomt. Du kan kontrollera det nuvarande värdet på sidan med <samp>PHP-information</samp>.',
+	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var> måste lämnas tomt eller ställas in på <samp>UTF-8</samp>. Du kan kontrollera det aktuella värdet på sidan <samp>PHP-information</samp>.',
 	'ERROR_DEFAULT_CHARSET'							=> 'Standardcharset är felaktigt konfigurerat',
 	'ERROR_DEFAULT_CHARSET_EXPLAIN'					=> '<var>default_charset</var> måste ställas in på <samp>UTF-8</samp>. Du kan kontrollera det aktuella värdet på <samp>PHP information</samp> sidan.',
 
